@@ -1,0 +1,9 @@
+TC ID,Feature / Module,Priority,Decision,Reasoning
+TC_LOGIN_001,SauceDemo Valid Login,High,Included,Core entry point required for all downstream workflows
+TC_LOGIN_007,SauceDemo locked_out_user Rejection,Medium,Included,Security and access-control edge case
+TC_CART_002,SauceDemo Multi-Item Cart & Price Verification,High,Included,Business-critical shopping cart path
+TC_CHK_005,SauceDemo Checkout Total Calculation,High,Included,Financial accuracy for subtotal tax and grand total
+TC_PB_OPEN_01,ParaBank Open New Account Deposit Validation,High,Included,Financial integrity and recently modified balance logic
+TC_PB_LOAN_01,ParaBank Request Loan Boundary Rule,High,Included,Core REQ-LOAN-01 business logic sharing account balance checks
+TC_PB_PROF_01,ParaBank Update Contact Info Validation,Medium,Included,High defect-history area found in Lab 05 SBTM session
+BUG_001,SauceDemo problem_user Identical Product Images,Low,Excluded,Known cosmetic defect deferred to full UI release cycle
