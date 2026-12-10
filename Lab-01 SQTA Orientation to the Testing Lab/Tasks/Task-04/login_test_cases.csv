@@ -1,0 +1,9 @@
+TC ID,Scenario / Objective,Precondition,Steps,Test Data,Expected Result,Actual Result,Status
+TC_LOGIN_001,Valid login,Login page open,1. Enter username 2. Enter password 3. Click Login,standard_user / secret_sauce,Products page is displayed,Products page is displayed,PASS
+TC_LOGIN_002,Invalid username,Login page open,1. Enter username 2. Enter password 3. Click Login,wrong_user / secret_sauce,Login rejected with credentials mismatch banner,Epic sadface: Username and password do not match any user in this service,PASS
+TC_LOGIN_003,Invalid password,Login page open,1. Enter username 2. Enter password 3. Click Login,standard_user / wrong_pass,Login rejected with credentials mismatch banner,Epic sadface: Username and password do not match any user in this service,PASS
+TC_LOGIN_004,Both fields blank,Login page open,1. Leave username empty 2. Leave password empty 3. Click Login,(blank) / (blank),Login rejected: Username is required,Epic sadface: Username is required,PASS
+TC_LOGIN_005,Username blank with valid password,Login page open,1. Leave username empty 2. Enter password 3. Click Login,(blank) / secret_sauce,Login rejected: Username is required,Epic sadface: Username is required,PASS
+TC_LOGIN_006,Password blank with valid username,Login page open,1. Enter username 2. Leave password empty 3. Click Login,standard_user / (blank),Login rejected: Password is required,Epic sadface: Password is required,PASS
+TC_LOGIN_007,locked_out_user rejected,Login page open,1. Enter username 2. Enter password 3. Click Login,locked_out_user / secret_sauce,Login rejected: user has been locked out,Epic sadface: Sorry this user has been locked out.,PASS
+TC_LOGIN_008,Password masking,Login page open,1. Enter username 2. Type password 3. Observe field,standard_user / secret_sauce,Password displayed as bullets not plain text,Bullets shown,PASS

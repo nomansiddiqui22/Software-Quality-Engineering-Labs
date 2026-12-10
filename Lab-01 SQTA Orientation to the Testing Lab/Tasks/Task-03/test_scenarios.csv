@@ -1,0 +1,9 @@
+ID,Scenario / Condition,Category,Expected Behavior
+TS_LOGIN_01,Valid credentials,Positive,User is redirected to the Products page
+TS_LOGIN_02,Invalid username with valid password,Negative,Login rejected with error banner
+TS_LOGIN_03,Valid username with invalid password,Negative,Login rejected with error banner
+TS_LOGIN_04,Both username and password blank,Boundary,Error: Epic sadface: Username is required
+TS_LOGIN_05,Username blank with valid password,Boundary,Error: Epic sadface: Username is required
+TS_LOGIN_06,Password blank with valid username,Boundary,Error: Epic sadface: Password is required
+TS_LOGIN_07,locked_out_user access,Negative,Access rejected with locked-out error shown
+TS_LOGIN_08,Password masking / basic usability,Usability,Password characters shown as dots/bullets not plain text
