@@ -1,0 +1,9 @@
+Bug ID,Title,Preconditions,Expected Result,Actual Result,Severity,Priority,Status
+BUG_001,Product images mismatch product names,Logged in as problem_user,Each product shows its own image,All products show the same image file,Major,Medium,Open
+BUG_002,Sorting has no effect on Products page,Logged in as problem_user,Products reorder according to selected option,Product order does not change,Major,Medium,New
+BUG_003,Some products cannot be added to the cart,Logged in as problem_user,Item added and cart badge increments,Button and badge do not update,Critical,High,Closed
+BUG_004,Remove button does not work for added items,Logged in as problem_user; item in cart,Item removed and badge decreases,Button stays Remove and badge unchanged,Major,High,New
+BUG_005,Last Name input overwrites First Name at checkout,Logged in as problem_user; item in cart,Last Name stores value and checkout continues,Text overwrites First Name; Last Name stays empty,Critical,High,New
+BUG_006,Clicking a product opens a different product detail page,Logged in as problem_user,Clicked product detail page opens,Different product detail page opens,Major,Medium,New
+BUG_007,Products page loads slowly after login,Logged in as performance_glitch_user,Products page loads within ~1 second,Page loads after ~5.28 second delay,Minor,Medium,Open
+BUG_008,Fleece Jacket page shows ITEM NOT FOUND with negative price,Logged in as problem_user,Fleece Jacket details and $49.99 price shown,ITEM NOT FOUND shown with price $-1,Major,Medium,New

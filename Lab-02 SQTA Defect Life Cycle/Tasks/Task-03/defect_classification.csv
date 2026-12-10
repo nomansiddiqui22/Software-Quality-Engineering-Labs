@@ -1,0 +1,9 @@
+ID,Observation / Condition,Suspected Severity,Suspected Priority
+DEF_01,All products show the same image on Products page (problem_user),Major,Medium
+DEF_02,Sorting by Name / Price does not change product order (problem_user),Major,Medium
+DEF_03,Some products cannot be added to the cart (problem_user),Critical,High
+DEF_04,Remove button does not work for some items (problem_user),Major,High
+DEF_05,Checkout: text typed in Last Name appears in First Name; Last Name stays empty (problem_user),Critical,High
+DEF_06,Clicking a product opens a different product's page (problem_user),Major,Medium
+DEF_07,Products page loads ~5s slower after login (performance_glitch_user),Minor,Medium
+DEF_08,Sauce Labs Fleece Jacket page shows ITEM NOT FOUND with negative price (problem_user),Major,Medium
